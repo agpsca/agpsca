@@ -37,8 +37,8 @@ I work alongside AI tools such as Kiro, Codex, Claude, and Hades CLI when they h
 
 ## Currently learning
 
-Postgraduate program in **Applied AI Engineering** at UNIPDS (expected completion: 2027).
+Postgraduate program in **Applied AI Engineering** at UNIPDS (expected completion: August 2027).
 
-**Languages:** Portuguese (native) · English (fluent) · Spanish (conversational) · German (learning) · Russian (up next)
+**Languages:** Portuguese (native) · English (fluent) · Spanish (conversational) · German (learning) · Russian (planned)
 
 [LinkedIn](https://www.linkedin.com/in/denis-ariotti/)
